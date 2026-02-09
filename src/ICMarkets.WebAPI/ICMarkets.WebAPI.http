@@ -1,0 +1,91 @@
+@ICMarkets.WebAPI_HostAddress = http://localhost:5173
+
+### Health Check
+GET {{ICMarkets.WebAPI_HostAddress}}/api/health
+Accept: application/json
+
+###
+
+### Fetch & Store Latest Bitcoin Snapshot (from BlockCypher)
+POST {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/btc/snapshots
+Accept: application/json
+
+###
+
+### Fetch & Store Latest Ethereum Snapshot
+POST {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/eth/snapshots
+Accept: application/json
+
+###
+
+### Fetch & Store Latest Dash Snapshot
+POST {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/dash/snapshots
+Accept: application/json
+
+###
+
+### Fetch & Store Latest Litecoin Snapshot
+POST {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/ltc/snapshots
+Accept: application/json
+
+###
+
+### Fetch & Store Latest Bitcoin Testnet Snapshot
+POST {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/btc_test3/snapshots
+Accept: application/json
+
+###
+
+### Get Latest Bitcoin Snapshot (from database)
+GET {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/btc/snapshots/latest
+Accept: application/json
+
+###
+
+### Get Latest Ethereum Snapshot (from database)
+GET {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/eth/snapshots/latest
+Accept: application/json
+
+###
+
+### Get Bitcoin History (default pagination)
+GET {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/btc/snapshots
+Accept: application/json
+
+###
+
+### Get Bitcoin History (with pagination)
+GET {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/btc/snapshots?skip=0&take=10
+Accept: application/json
+
+###
+
+### Get Ethereum History
+GET {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/eth/snapshots?skip=0&take=5
+Accept: application/json
+
+###
+
+### Get Snapshot by ID (replace with actual GUID from previous POST responses)
+GET {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/snapshots/00000000-0000-0000-0000-000000000000
+Accept: application/json
+
+###
+
+### Test Invalid Network (POST)
+POST {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/invalid/snapshots
+Accept: application/json
+
+###
+
+### Test Invalid Network (GET)
+GET {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/invalid/snapshots/latest
+Accept: application/json
+
+###
+
+### Test Invalid Pagination (take > 100)
+GET {{ICMarkets.WebAPI_HostAddress}}/api/blockchains/btc/snapshots?skip=0&take=150
+Accept: application/json
+
+###

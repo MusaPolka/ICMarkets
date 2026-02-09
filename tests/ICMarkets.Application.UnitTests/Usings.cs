@@ -1,0 +1,11 @@
+global using Xunit;
+global using FluentAssertions;
+global using Moq;
+global using ICMarkets.Application.Commands.FetchLatestSnapshot;
+global using ICMarkets.Application.Queries.GetSnapshotHistory;
+global using ICMarkets.Application.DTOs;
+global using ICMarkets.Application.Interfaces;
+global using ICMarkets.Domain.Entities;
+global using ICMarkets.Domain.Enums;
+global using ICMarkets.Domain.Interfaces;
+global using ICMarkets.Domain.ValueObjects;
